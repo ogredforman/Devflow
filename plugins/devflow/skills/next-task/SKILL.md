@@ -42,6 +42,8 @@ few, well-batched steps. This matters as much as getting it right the first time
   thread title. So always look for a rename tool: check your tools, then any deferred-tool list
   (load it with ToolSearch, e.g. query `thread rename`). One like `thread_update` with
   `action: "rename"` and no thread id renames the current thread. Call it. If none exists, skip this.
+  Some hosts auto-title the thread in the background and can overwrite this name, so steps 3 and 7
+  rename it again with the same title.
 
 ## 2. Understand it
 
@@ -69,6 +71,7 @@ few, well-batched steps. This matters as much as getting it right the first time
 - If the task is large (e.g. many endpoints or screens, or more than ~8 files), propose splitting it
   into smaller PLAN tasks (e.g. `1.5.13` and `1.5.13b`) and doing only the first now. Long sessions
   cost far more per step than short ones.
+- If you renamed the thread in step 1, rename it again with the same title (no need to check it first).
 - **Stop and wait for the user's approval.** Do not write code yet. If the user changes the plan,
   update it and continue. Approving the plan also approves committing the finished task (step 7).
 
@@ -137,5 +140,6 @@ One review per task. Findings land in an already large context, so every extra r
   - a file the task changed already had uncommitted edits at step 1;
   - a Blocking finding or a test/lint failure is still open;
   - the project isn't a git repository.
+- If you renamed the thread in step 1, rename it again with the same title.
 - Give the user a short summary: what was built, anything skipped or parked, and the commit (hash
   and message) or the suggested message. Don't start the next task.
