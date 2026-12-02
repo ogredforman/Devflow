@@ -65,13 +65,17 @@ few, well-batched steps. This matters as much as getting it right the first time
 
 ## 3. Plan, then stop
 
+- If you renamed the thread in step 1, rename it again with the same title (no need to check it first)
+  *before* writing the plan.
 - Propose an implementation plan: files to create or change, key types and functions, and the tests you'll write.
   End it with the commit it will make: `When done: commits "<message>" (say "no commit" to skip).`
   If AGENTS.md opts out (see step 7), say it will suggest the message instead.
 - If the task is large (e.g. many endpoints or screens, or more than ~8 files), propose splitting it
   into smaller PLAN tasks (e.g. `1.5.13` and `1.5.13b`) and doing only the first now. Long sessions
   cost far more per step than short ones.
-- If you renamed the thread in step 1, rename it again with the same title (no need to check it first).
+- Write the plan, with the task restatement from step 2, as your final message, with no tool call after
+  it. Some hosts (e.g. T3 Code) show only the text after the last tool call as the reply and fold or
+  hide text written between tool calls.
 - **Stop and wait for the user's approval.** Do not write code yet. If the user changes the plan,
   update it and continue. Approving the plan also approves committing the finished task (step 7).
 
@@ -142,4 +146,5 @@ One review per task. Findings land in an already large context, so every extra r
   - the project isn't a git repository.
 - If you renamed the thread in step 1, rename it again with the same title.
 - Give the user a short summary: what was built, anything skipped or parked, and the commit (hash
-  and message) or the suggested message. Don't start the next task.
+  and message) or the suggested message. Don't start the next task. Make this the final message, with no
+  tool call after it.
